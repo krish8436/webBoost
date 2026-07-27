@@ -46,7 +46,6 @@
     "zustand": "^5.0.14"
   },
   "devDependencies": {
-    "@oxlint/binding-darwin-arm64": "^1.75.0",
     "@types/csso": "^5.0.4",
     "@types/node": "^24.13.3",
     "@types/qrcode": "^1.5.6",
